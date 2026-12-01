@@ -1,6 +1,6 @@
 # How A Front Office Can Most Effectively Improve An NFL Team
 
-[![Open the dashboard on Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HarishParu/nfl-dashboard/HEAD?urlpath=voila%2Frender%2Fdashboard.ipynb)
+[![Open the dashboard on Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/HarishParu/nfl-dashboard-ds2023/HEAD?urlpath=voila%2Frender%2Fdashboard.ipynb)
 
 An interactive dashboard of NFL player and team data from 2020–2025. Click the badge above to open it
 (the first launch can take a few minutes while Binder sets things up).
